@@ -1,0 +1,1485 @@
+{
+  "locations": [
+    {
+      "id": 1,
+      "storeName": "rosto",
+      "line": "Línea e I",
+      "address": "Avenida Línea y calle I, Plaza de la revolución",
+      "schedule": "Abierto de lunes a viernes, 8:00 am-8:00 pm",
+      "isOpen": true
+    },
+    {
+      "id": 2,
+      "storeName": "galia",
+      "line": "Línea e I",
+      "address": "Avenida Línea y calle I, Plaza de la revolución",
+      "schedule": "Abierto de lunes a viernes, 8:00 am-8:00 pm",
+      "isOpen": true
+    },
+    {
+      "id": 3,
+      "storeName": "rosto",
+      "line": "Calzada y K",
+      "address": "Calzada y K, Plaza de la revolución",
+      "schedule": "Abierto de lunes a viernes, 8:00 am-8:00 pm",
+      "isOpen": true
+    },
+    {
+      "id": 4,
+      "storeName": "galia",
+      "line": "Calzada y K",
+      "address": "Calzada y K, Plaza de la revolución",
+      "schedule": "Abierto de lunes a viernes, 8:00 am-8:00 pm",
+      "isOpen": true
+    },
+    {
+      "id": 5,
+      "storeName": "rosto",
+      "line": "23 y 12",
+      "address": "23 y 12, Plaza de la revolución",
+      "schedule": "Cerrado temporalmente",
+      "isOpen": false
+    },
+    {
+      "id": 6,
+      "storeName": "rosto",
+      "line": "A y B",
+      "address": "A y B siendo dirección",
+      "schedule": "Cerrado temporalmente",
+      "isOpen": false
+    },
+    {
+      "id": 7,
+      "storeName": "galia",
+      "line": "A y B",
+      "address": "A y B siendo dirección",
+      "schedule": "Abierto de lunes a viernes, 8:00 am-8:00 pm",
+      "isOpen": true
+    }
+  ],
+  "businessDetails": {
+    "galia": {
+      "name": "Galia",
+      "description": "Perteneciente al grupo Imperial, somos una red de Bar-Cafeterías especializado en Helados con variedades de dulces y otros productos.",
+      "focus": "Nuestra misión es brindar un servicio de extrema calidad y eficiencia enfocado en el empleo de tecnologías novedosas que prioricen la satisfacción del cliente.",
+      "info": "Contamos con servicio de mensajería, reservas y regogidas en establecimientos con una amplica cantidad de locaciones.",
+      "address": "Puede encontrarnos en Calle Línea #1708 entre Calle I y Calle H. Vedado, municipio Plaza de la revolución, La Habana, Cuba.",
+      "phone": "+535 56752456",
+      "facebook": "Galia en la habana",
+      "instagram": "@Galia_en_la_habana",
+      "schedule": "Abierto de lunes a viernes, 8:00 am-8:00 pm"
+    },
+    "rosto": {
+      "name": "Rosto",
+      "description": "Perteneciente al grupo Imperial, somos una red de establecimientos de comida rápida especializado en variedades de pollos y otros productos.",
+      "focus": "Nuestra misión es brindar un servicio de extrema calidad y eficiencia enfocado en el empleo de tecnologías novedosas que prioricen la satisfacción del cliente.",
+      "info": "Contamos con servicio de mensajería, reservas y regogidas en establecimientos con una amplica cantidad de locaciones.",
+      "address": "Puede encontrarnos en Calle Línea #1708 entre Calle I y Calle H. Vedado, municipio Plaza de la revolución, La Habana, Cuba.",
+      "phone": "+535 56752456",
+      "facebook": "Rosto en la habana",
+      "instagram": "@Rosto_en_la_habana",
+      "schedule": "Abierto de lunes a viernes, 8:00 am-8:00 pm"
+    }
+  },
+  "combos": [
+    {
+      "id": 1,
+      "storeName": "rosto",
+      "imageUrl": "/assets/combos/combo1.png",
+      "order": 1
+    },
+    {
+      "id": 2,
+      "storeName": "rosto",
+      "imageUrl": "/assets/combos/combo2.png",
+      "order": 2
+    },
+    {
+      "id": 3,
+      "storeName": "rosto",
+      "imageUrl": "/assets/combos/combo3.png",
+      "order": 3
+    },
+    {
+      "id": 4,
+      "storeName": "rosto",
+      "imageUrl": "/assets/combos/combo4.png",
+      "order": 4
+    },
+    {
+      "id": 5,
+      "storeName": "galia",
+      "imageUrl": "/assets/combos/combo1.png",
+      "order": 1
+    },
+    {
+      "id": 6,
+      "storeName": "galia",
+      "imageUrl": "/assets/combos/combo2.png",
+      "order": 2
+    },
+    {
+      "id": 7,
+      "storeName": "galia",
+      "imageUrl": "/assets/combos/combo3.png",
+      "order": 3
+    },
+    {
+      "id": 8,
+      "storeName": "galia",
+      "imageUrl": "/assets/combos/combo4.png",
+      "order": 4
+    }
+  ],
+  "products": [
+  {
+    "id": 1,
+    "storeName": "galia",
+    "name": "Café Americano",
+    "description": "Café negro servido caliente",
+    "promotionalText": null,
+    "type": "STOCK",
+    "stockLimit": true,
+    "totalQuantity": "45.000000",
+    "totalReserved": "2.0000",
+    "measure": "UNIT",
+    "suggested": true,
+    "onSale": false,
+    "newArrival": true,
+    "showWhenOutStock": true,
+    "showRemainQuantities": false,
+    "isWholesale": false,
+    "minimunWholesaleAmount": 1,
+    "onSaleType": null,
+    "onSaleDiscountAmount": null,
+    "min": "0.0000",
+    "pointsAmount": null,
+    "salesCategory": {
+      "id": 5,
+      "name": "Cafés",
+      "description": "Café cubano de alta calidad en todas sus variedades",
+      "index": 5
+    },
+    "onSalePrice": null,
+    "rating": 2.3,
+    "reviewCount": 3,
+    "prices": [
+      {
+        "price": 350,
+        "codeCurrency": "CUP",
+        "isMain": true,
+        "priceSystemId": 52
+      }
+    ],
+    "images": [
+      {
+        "id": 1,
+        "src": "/assets/products/galia/americano.jpg",
+        "thumbnail": "/assets/products/galia/americano.jpg",
+        "blurHash": "UiQcu3xu^-%2x]kBjFWC%Nj?R4jcxtayj^of"
+      }
+    ],
+    "productFeatureFamilies": [],
+    "stockAreaProducts": [
+      {
+        "quantity": "45.000000",
+        "reserved": "2.000000"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "storeName": "galia",
+    "name": "Baguette de Jamón",
+    "description": "Pan baguette con jamón, queso y vegetales frescos",
+    "promotionalText": "¡Oferta del día!",
+    "type": "STOCK",
+    "stockLimit": true,
+    "totalQuantity": "25.000000",
+    "totalReserved": "0.0000",
+    "measure": "UNIT",
+    "suggested": true,
+    "onSale": true,
+    "newArrival": false,
+    "showWhenOutStock": true,
+    "showRemainQuantities": false,
+    "isWholesale": false,
+    "minimunWholesaleAmount": 1,
+    "onSaleType": "PERCENTAGE",
+    "onSaleDiscountAmount": 15,
+    "min": "0.0000",
+    "pointsAmount": 25,
+    "salesCategory": {
+      "id": 4,
+      "name": "Entrepanes",
+      "description": "Sándwiches y bocadillos con ingredientes frescos",
+      "index": 4
+    },
+    "onSalePrice": 680,
+    "rating": 3.0,
+    "reviewCount": 3,
+    "prices": [
+      {
+        "price": 800,
+        "codeCurrency": "CUP",
+        "isMain": true,
+        "priceSystemId": 52
+      }
+    ],
+    "images": [
+      {
+        "id": 2,
+        "src": "/assets/products/galia/baguette_de_jamon.jpg",
+        "thumbnail": "/assets/products/galia/baguette_de_jamon.jpg",
+        "blurHash": "UiQcu3xu^-%2x]kBjFWC%Nj?R4jcxtayj^of"
+      }
+    ],
+    "productFeatureFamilies": [],
+    "stockAreaProducts": [
+      {
+        "quantity": "25.000000",
+        "reserved": "0.000000"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "storeName": "galia",
+    "name": "Batido de Helado",
+    "description": "Batido cremoso con helado de vainilla",
+    "promotionalText": null,
+    "type": "STOCK",
+    "stockLimit": true,
+    "totalQuantity": "30.000000",
+    "totalReserved": "1.0000",
+    "measure": "UNIT",
+    "suggested": false,
+    "onSale": true,
+    "newArrival": true,
+    "showWhenOutStock": true,
+    "showRemainQuantities": false,
+    "isWholesale": false,
+    "minimunWholesaleAmount": 1,
+    "onSaleType": "PERCENTAGE",
+    "onSaleDiscountAmount": 10,
+    "min": "0.0000",
+    "pointsAmount": 50,
+    "salesCategory": {
+      "id": 1,
+      "name": "Helados",
+      "description": "Deliciosos helados artesanales en diversas presentaciones",
+      "index": 1
+    },
+    "onSalePrice": 585,
+    "rating": 4.8,
+    "reviewCount": 4,
+    "prices": [
+      {
+        "price": 650,
+        "codeCurrency": "CUP",
+        "isMain": true,
+        "priceSystemId": 52
+      }
+    ],
+    "images": [
+      {
+        "id": 3,
+        "src": "/assets/products/galia/batido_de_helado.png",
+        "thumbnail": "/assets/products/galia/batido_de_helado.png",
+        "blurHash": "UiQcu3xu^-%2x]kBjFWC%Nj?R4jcxtayj^of"
+      }
+    ],
+    "productFeatureFamilies": [],
+    "stockAreaProducts": [
+      {
+        "quantity": "30.000000",
+        "reserved": "1.000000"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "storeName": "galia",
+    "name": "Brownie",
+    "description": "Brownie de chocolate con nueces",
+    "promotionalText": null,
+    "type": "STOCK",
+    "stockLimit": true,
+    "totalQuantity": "40.000000",
+    "totalReserved": "0.0000",
+    "measure": "UNIT",
+    "suggested": true,
+    "onSale": false,
+    "newArrival": false,
+    "showWhenOutStock": true,
+    "showRemainQuantities": false,
+    "isWholesale": false,
+    "minimunWholesaleAmount": 1,
+    "onSaleType": null,
+    "onSaleDiscountAmount": null,
+    "min": "0.0000",
+    "pointsAmount": null,
+    "salesCategory": {
+      "id": 3,
+      "name": "Dulces",
+      "description": "Postres y dulces caseros recién horneados",
+      "index": 3
+    },
+    "onSalePrice": null,
+    "rating": 2.7,
+    "reviewCount": 3,
+    "prices": [
+      {
+        "price": 450,
+        "codeCurrency": "CUP",
+        "isMain": true,
+        "priceSystemId": 52
+      }
+    ],
+    "images": [
+      {
+        "id": 4,
+        "src": "/assets/products/galia/brownie.jpg",
+        "thumbnail": "/assets/products/galia/brownie.jpg",
+        "blurHash": "UiQcu3xu^-%2x]kBjFWC%Nj?R4jcxtayj^of"
+      }
+    ],
+    "productFeatureFamilies": [],
+    "stockAreaProducts": [
+      {
+        "quantity": "40.000000",
+        "reserved": "0.000000"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "storeName": "galia",
+    "name": "Café Bombón",
+    "description": "Café con leche condensada",
+    "promotionalText": null,
+    "type": "STOCK",
+    "stockLimit": true,
+    "totalQuantity": "35.000000",
+    "totalReserved": "3.0000",
+    "measure": "UNIT",
+    "suggested": false,
+    "onSale": true,
+    "newArrival": false,
+    "showWhenOutStock": true,
+    "showRemainQuantities": false,
+    "isWholesale": false,
+    "minimunWholesaleAmount": 1,
+    "onSaleType": "PERCENTAGE",
+    "onSaleDiscountAmount": 12,
+    "min": "0.0000",
+    "pointsAmount": null,
+    "salesCategory": {
+      "id": 5,
+      "name": "Cafés",
+      "description": "Café cubano de alta calidad en todas sus variedades",
+      "index": 5
+    },
+    "onSalePrice": 352,
+    "rating": 3.5,
+    "reviewCount": 4,
+    "prices": [
+      {
+        "price": 400,
+        "codeCurrency": "CUP",
+        "isMain": true,
+        "priceSystemId": 52
+      }
+    ],
+    "images": [
+      {
+        "id": 5,
+        "src": "/assets/products/galia/cafe_bombon.jpg",
+        "thumbnail": "/assets/products/galia/cafe_bombon.jpg",
+        "blurHash": "UiQcu3xu^-%2x]kBjFWC%Nj?R4jcxtayj^of"
+      }
+    ],
+    "productFeatureFamilies": [],
+    "stockAreaProducts": [
+      {
+        "quantity": "35.000000",
+        "reserved": "3.000000"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "storeName": "galia",
+    "name": "Capuchino",
+    "description": "Café espresso con leche espumosa",
+    "promotionalText": null,
+    "type": "STOCK",
+    "stockLimit": true,
+    "totalQuantity": "50.000000",
+    "totalReserved": "4.0000",
+    "measure": "UNIT",
+    "suggested": true,
+    "onSale": true,
+    "newArrival": true,
+    "showWhenOutStock": true,
+    "showRemainQuantities": false,
+    "isWholesale": false,
+    "minimunWholesaleAmount": 1,
+    "onSaleType": "PERCENTAGE",
+    "onSaleDiscountAmount": 10,
+    "min": "0.0000",
+    "pointsAmount": 15,
+    "salesCategory": {
+      "id": 5,
+      "name": "Cafés",
+      "description": "Café cubano de alta calidad en todas sus variedades",
+      "index": 5
+    },
+    "onSalePrice": 450,
+    "rating": 4.4,
+    "reviewCount": 5,
+    "prices": [
+      {
+        "price": 500,
+        "codeCurrency": "CUP",
+        "isMain": true,
+        "priceSystemId": 52
+      }
+    ],
+    "images": [
+      {
+        "id": 6,
+        "src": "/assets/products/galia/capuchino.jpg",
+        "thumbnail": "/assets/products/galia/capuchino.jpg",
+        "blurHash": "UiQcu3xu^-%2x]kBjFWC%Nj?R4jcxtayj^of"
+      }
+    ],
+    "productFeatureFamilies": [],
+    "stockAreaProducts": [
+      {
+        "quantity": "50.000000",
+        "reserved": "4.000000"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "storeName": "rosto",
+    "name": "Alitas Fritas",
+    "description": "Alitas de pollo fritas con salsa especial",
+    "promotionalText": "¡Super popular!",
+    "type": "STOCK",
+    "stockLimit": true,
+    "totalQuantity": "45.000000",
+    "totalReserved": "5.0000",
+    "measure": "UNIT",
+    "suggested": true,
+    "onSale": false,
+    "newArrival": false,
+    "showWhenOutStock": true,
+    "showRemainQuantities": false,
+    "isWholesale": false,
+    "minimunWholesaleAmount": 1,
+    "onSaleType": null,
+    "onSaleDiscountAmount": null,
+    "min": "0.0000",
+    "pointsAmount": 75,
+    "salesCategory": {
+      "id": 6,
+      "name": "Pollos",
+      "description": "Pollo frito crujiente y sabroso en diversas presentaciones",
+      "index": 6
+    },
+    "onSalePrice": null,
+    "rating": 4.5,
+    "reviewCount": 4,
+    "prices": [
+      {
+        "price": 1200,
+        "codeCurrency": "CUP",
+        "isMain": true,
+        "priceSystemId": 52
+      },
+      {
+        "price": 3,
+        "codeCurrency": "USD",
+        "isMain": false,
+        "priceSystemId": 114
+      }
+    ],
+    "images": [
+      {
+        "id": 31,
+        "src": "/assets/products/rosto/alitas_fritas.png",
+        "thumbnail": "/assets/products/rosto/alitas_fritas.png",
+        "blurHash": "UiQcu3xu^-%2x]kBjFWC%Nj?R4jcxtayj^of"
+      }
+    ],
+    "productFeatureFamilies": [],
+    "stockAreaProducts": [
+      {
+        "quantity": "45.000000",
+        "reserved": "5.000000"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "storeName": "rosto",
+    "name": "Bolitas de Queso",
+    "description": "Deliciosas bolitas de queso empanizadas y fritas",
+    "promotionalText": null,
+    "type": "STOCK",
+    "stockLimit": true,
+    "totalQuantity": "35.000000",
+    "totalReserved": "2.0000",
+    "measure": "UNIT",
+    "suggested": false,
+    "onSale": true,
+    "newArrival": true,
+    "showWhenOutStock": true,
+    "showRemainQuantities": false,
+    "isWholesale": false,
+    "minimunWholesaleAmount": 1,
+    "onSaleType": "PERCENTAGE",
+    "onSaleDiscountAmount": 15,
+    "min": "0.0000",
+    "pointsAmount": 50,
+    "salesCategory": {
+      "id": 8,
+      "name": "Entrepanes",
+      "description": "Sándwiches especiales con pollo y más",
+      "index": 8
+    },
+    "onSalePrice": 680,
+    "rating": 2.5,
+    "reviewCount": 2,
+    "prices": [
+      {
+        "price": 800,
+        "codeCurrency": "CUP",
+        "isMain": true,
+        "priceSystemId": 52
+      }
+    ],
+    "images": [
+      {
+        "id": 32,
+        "src": "/assets/products/rosto/bolitas de queso.png",
+        "thumbnail": "/assets/products/rosto/bolitas de queso.png",
+        "blurHash": "UiQcu3xu^-%2x]kBjFWC%Nj?R4jcxtayj^of"
+      }
+    ],
+    "productFeatureFamilies": [],
+    "stockAreaProducts": [
+      {
+        "quantity": "35.000000",
+        "reserved": "2.000000"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "storeName": "rosto",
+    "name": "Chicken Strips",
+    "description": "Tiras de pechuga de pollo empanizadas",
+    "promotionalText": null,
+    "type": "STOCK",
+    "stockLimit": true,
+    "totalQuantity": "40.000000",
+    "totalReserved": "3.0000",
+    "measure": "UNIT",
+    "suggested": true,
+    "onSale": false,
+    "newArrival": true,
+    "showWhenOutStock": true,
+    "showRemainQuantities": false,
+    "isWholesale": false,
+    "minimunWholesaleAmount": 1,
+    "onSaleType": null,
+    "onSaleDiscountAmount": null,
+    "min": "0.0000",
+    "pointsAmount": 60,
+    "salesCategory": {
+      "id": 6,
+      "name": "Pollos",
+      "description": "Pollo frito crujiente y sabroso en diversas presentaciones",
+      "index": 6
+    },
+    "onSalePrice": null,
+    "rating": 4.0,
+    "reviewCount": 3,
+    "prices": [
+      {
+        "price": 1100,
+        "codeCurrency": "CUP",
+        "isMain": true,
+        "priceSystemId": 52
+      },
+      {
+        "price": 2.8,
+        "codeCurrency": "USD",
+        "isMain": false,
+        "priceSystemId": 114
+      }
+    ],
+    "images": [
+      {
+        "id": 33,
+        "src": "/assets/products/rosto/chicken_strips.png",
+        "thumbnail": "/assets/products/rosto/chicken_strips.png",
+        "blurHash": "UiQcu3xu^-%2x]kBjFWC%Nj?R4jcxtayj^of"
+      }
+    ],
+    "productFeatureFamilies": [],
+    "stockAreaProducts": [
+      {
+        "quantity": "40.000000",
+        "reserved": "3.000000"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "storeName": "rosto",
+    "name": "Durmettes",
+    "description": "Durmettes de pollo marinados y fritos",
+    "promotionalText": "¡Oferta especial!",
+    "type": "STOCK",
+    "stockLimit": true,
+    "totalQuantity": "30.000000",
+    "totalReserved": "1.0000",
+    "measure": "UNIT",
+    "suggested": false,
+    "onSale": true,
+    "newArrival": false,
+    "showWhenOutStock": true,
+    "showRemainQuantities": false,
+    "isWholesale": false,
+    "minimunWholesaleAmount": 1,
+    "onSaleType": "PERCENTAGE",
+    "onSaleDiscountAmount": 12,
+    "min": "0.0000",
+    "pointsAmount": 70,
+    "salesCategory": {
+      "id": 6,
+      "name": "Pollos",
+      "description": "Pollo frito crujiente y sabroso en diversas presentaciones",
+      "index": 6
+    },
+    "onSalePrice": 1056,
+    "rating": 4.4,
+    "reviewCount": 5,
+    "prices": [
+      {
+        "price": 1200,
+        "codeCurrency": "CUP",
+        "isMain": true,
+        "priceSystemId": 52
+      }
+    ],
+    "images": [
+      {
+        "id": 34,
+        "src": "/assets/products/rosto/durmettes.png",
+        "thumbnail": "/assets/products/rosto/durmettes.png",
+        "blurHash": "UiQcu3xu^-%2x]kBjFWC%Nj?R4jcxtayj^of"
+      }
+    ],
+    "productFeatureFamilies": [],
+    "stockAreaProducts": [
+      {
+        "quantity": "30.000000",
+        "reserved": "1.000000"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "storeName": "rosto",
+    "name": "Muslitos Crispy",
+    "description": "Muslitos de pollo extra crujientes",
+    "promotionalText": null,
+    "type": "STOCK",
+    "stockLimit": true,
+    "totalQuantity": "38.000000",
+    "totalReserved": "4.0000",
+    "measure": "UNIT",
+    "suggested": true,
+    "onSale": true,
+    "newArrival": true,
+    "showWhenOutStock": true,
+    "showRemainQuantities": false,
+    "isWholesale": false,
+    "minimunWholesaleAmount": 1,
+    "onSaleType": "PERCENTAGE",
+    "onSaleDiscountAmount": 8,
+    "min": "0.0000",
+    "pointsAmount": 65,
+    "salesCategory": {
+      "id": 6,
+      "name": "Pollos",
+      "description": "Pollo frito crujiente y sabroso en diversas presentaciones",
+      "index": 6
+    },
+    "onSalePrice": 1196,
+    "rating": 3.0,
+    "reviewCount": 3,
+    "prices": [
+      {
+        "price": 1300,
+        "codeCurrency": "CUP",
+        "isMain": true,
+        "priceSystemId": 52
+      },
+      {
+        "price": 3.2,
+        "codeCurrency": "USD",
+        "isMain": false,
+        "priceSystemId": 114
+      }
+    ],
+    "images": [
+      {
+        "id": 35,
+        "src": "/assets/products/rosto/muslitos_crispy.png",
+        "thumbnail": "/assets/products/rosto/muslitos_crispy.png",
+        "blurHash": "UiQcu3xu^-%2x]kBjFWC%Nj?R4jcxtayj^of"
+      }
+    ],
+    "productFeatureFamilies": [],
+    "stockAreaProducts": [
+      {
+        "quantity": "38.000000",
+        "reserved": "4.000000"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "storeName": "rosto",
+    "name": "Popcorn de Pollo",
+    "description": "Bocaditos de pollo empanizados estilo popcorn",
+    "promotionalText": "¡Nuevo!",
+    "type": "STOCK",
+    "stockLimit": true,
+    "totalQuantity": "42.000000",
+    "totalReserved": "0.0000",
+    "measure": "UNIT",
+    "suggested": false,
+    "onSale": false,
+    "newArrival": true,
+    "showWhenOutStock": true,
+    "showRemainQuantities": false,
+    "isWholesale": false,
+    "minimunWholesaleAmount": 1,
+    "onSaleType": null,
+    "onSaleDiscountAmount": null,
+    "min": "0.0000",
+    "pointsAmount": 55,
+    "salesCategory": {
+      "id": 6,
+      "name": "Pollos",
+      "description": "Pollo frito crujiente y sabroso en diversas presentaciones",
+      "index": 6
+    },
+    "onSalePrice": null,
+    "rating": 3.5,
+    "reviewCount": 4,
+    "prices": [
+      {
+        "price": 950,
+        "codeCurrency": "CUP",
+        "isMain": true,
+        "priceSystemId": 52
+      },
+      {
+        "price": 2.5,
+        "codeCurrency": "USD",
+        "isMain": false,
+        "priceSystemId": 114
+      }
+    ],
+    "images": [
+      {
+        "id": 36,
+        "src": "/assets/products/rosto/popcorn_de_pollo.png",
+        "thumbnail": "/assets/products/rosto/popcorn_de_pollo.png",
+        "blurHash": "UiQcu3xu^-%2x]kBjFWC%Nj?R4jcxtayj^of"
+      }
+    ],
+    "productFeatureFamilies": [],
+    "stockAreaProducts": [
+      {
+        "quantity": "42.000000",
+        "reserved": "0.000000"
+      }
+    ]
+  }
+],
+  "productDetails": [
+    {
+      "productId": 1,
+      "details": [
+        {
+          "detail": "Tamaño",
+          "desc": "250 ml"
+        },
+        {
+          "detail": "Tipo de café",
+          "desc": "Arábica 100% cubano"
+        },
+        {
+          "detail": "Intensidad",
+          "desc": "Media-alta"
+        },
+        {
+          "detail": "Servicio",
+          "desc": "En taza de cerámica"
+        }
+      ]
+    },
+    {
+      "productId": 2,
+      "details": [
+        {
+          "detail": "Tamaño",
+          "desc": "30 cm"
+        },
+        {
+          "detail": "Ingredientes principales",
+          "desc": "Jamón serrano, queso gouda, lechuga, tomate"
+        },
+        {
+          "detail": "Aderezos",
+          "desc": "Mayonesa, mostaza, aceite de oliva"
+        },
+        {
+          "detail": "Pan",
+          "desc": "Baguette artesanal recién horneado"
+        }
+      ]
+    },
+    {
+      "productId": 3,
+      "details": [
+        {
+          "detail": "Tamaño",
+          "desc": "400 ml"
+        },
+        {
+          "detail": "Sabor base",
+          "desc": "Vainilla (opcional chocolate o fresa)"
+        },
+        {
+          "detail": "Ingredientes",
+          "desc": "Helado artesanal, leche, azúcar"
+        },
+        {
+          "detail": "Decoración",
+          "desc": "Crema chantilly y sirope de chocolate"
+        }
+      ]
+    },
+    {
+      "productId": 4,
+      "details": [
+        {
+          "detail": "Tamaño",
+          "desc": "10x10 cm"
+        },
+        {
+          "detail": "Chocolate",
+          "desc": "70% cacao"
+        },
+        {
+          "detail": "Nueces",
+          "desc": "Pacanas trituradas"
+        },
+        {
+          "detail": "Textura",
+          "desc": "Húmedo en centro, crujiente bordes"
+        }
+      ]
+    },
+    {
+      "productId": 5,
+      "details": [
+        {
+          "detail": "Tamaño",
+          "desc": "200 ml"
+        },
+        {
+          "detail": "Proporción",
+          "desc": "50% café, 50% leche condensada"
+        },
+        {
+          "detail": "Tipo de café",
+          "desc": "Espresso intenso"
+        },
+        {
+          "detail": "Servicio",
+          "desc": "En vaso de vidrio transparente"
+        }
+      ]
+    },
+    {
+      "productId": 6,
+      "details": [
+        {
+          "detail": "Tamaño",
+          "desc": "250 ml"
+        },
+        {
+          "detail": "Proporción",
+          "desc": "1/3 espresso, 1/3 leche, 1/3 espuma"
+        },
+        {
+          "detail": "Decoración",
+          "desc": "Cacao en polvo o canela"
+        },
+        {
+          "detail": "Temperatura",
+          "desc": "Leche vaporizada a 65°C"
+        }
+      ]
+    },
+    {
+      "productId": 31,
+      "details": [
+        {
+          "detail": "Cantidad",
+          "desc": "8 unidades"
+        },
+        {
+          "detail": "Peso",
+          "desc": "Aprox. 800 g"
+        },
+        {
+          "detail": "Salsas disponibles",
+          "desc": "BBQ, Buffalo, Teriyaki, Miel-mostaza"
+        },
+        {
+          "detail": "Acompañamiento",
+          "desc": "Papas fritas (opcional)"
+        }
+      ]
+    },
+    {
+      "productId": 32,
+      "details": [
+        {
+          "detail": "Cantidad",
+          "desc": "10 unidades"
+        },
+        {
+          "detail": "Tipo de queso",
+          "desc": "Mozzarella y cheddar"
+        },
+        {
+          "detail": "Cobertura",
+          "desc": "Pan rallado especial crujiente"
+        },
+        {
+          "detail": "Salsa",
+          "desc": "Marinara incluida"
+        }
+      ]
+    },
+    {
+      "productId": 33,
+      "details": [
+        {
+          "detail": "Cantidad",
+          "desc": "6 unidades"
+        },
+        {
+          "detail": "Peso",
+          "desc": "Aprox. 300 g"
+        },
+        {
+          "detail": "Corte",
+          "desc": "Pechuga de pollo sin piel"
+        },
+        {
+          "detail": "Marinado",
+          "desc": "24 horas en especias"
+        }
+      ]
+    },
+    {
+      "productId": 34,
+      "details": [
+        {
+          "detail": "Cantidad",
+          "desc": "10 piezas"
+        },
+        {
+          "detail": "Piezas",
+          "desc": "Alitas y contramuslos pequeños"
+        },
+        {
+          "detail": "Marinado",
+          "desc": "Soya, miel, ajo y jengibre"
+        },
+        {
+          "detail": "Tiempo de marinado",
+          "desc": "12 horas mínimo"
+        }
+      ]
+    },
+    {
+      "productId": 35,
+      "details": [
+        {
+          "detail": "Cantidad",
+          "desc": "5 unidades"
+        },
+        {
+          "detail": "Peso",
+          "desc": "Aprox. 500 g"
+        },
+        {
+          "detail": "Cobertura",
+          "desc": "Doble empanizado especial"
+        },
+        {
+          "detail": "Crujiente",
+          "desc": "Textura extra crujiente 48 horas"
+        }
+      ]
+    },
+    {
+      "productId": 36,
+      "details": [
+        {
+          "detail": "Porción",
+          "desc": "Grande (para 2-3 personas)"
+        },
+        {
+          "detail": "Cantidad",
+          "desc": "Aprox. 25-30 piezas"
+        },
+        {
+          "detail": "Corte",
+          "desc": "Pechuga de pollo en cubos pequeños"
+        },
+        {
+          "detail": "Salsas incluidas",
+          "desc": "BBQ y ranch"
+        }
+      ]
+    }
+  ],
+  "valuations": [
+    {
+      "id": 1,
+      "productId": 1,
+      "userName": "Carlos Rodríguez",
+      "rating": 2,
+      "date": "2024-01-15",
+      "userImage": "/assets/users/user1.jpg"
+    },
+    {
+      "id": 2,
+      "productId": 1,
+      "userName": "Ana Martínez",
+      "rating": 3,
+      "date": "2024-01-20",
+      "userImage": "/assets/users/user2.jpg"
+    },
+    {
+      "id": 3,
+      "productId": 1,
+      "userName": "Luis Fernández",
+      "rating": 2,
+      "date": "2024-02-05",
+      "userImage": "/assets/users/user3.jpg"
+    },
+    {
+      "id": 4,
+      "productId": 2,
+      "userName": "Ana Martínez",
+      "rating": 4,
+      "date": "2024-02-10",
+      "userImage": "/assets/users/user2.jpg"
+    },
+    {
+      "id": 5,
+      "productId": 2,
+      "userName": "José García",
+      "rating": 3,
+      "date": "2024-02-12",
+      "userImage": "/assets/users/user4.jpg"
+    },
+    {
+      "id": 6,
+      "productId": 2,
+      "userName": "Laura Díaz",
+      "rating": 2,
+      "date": "2024-02-15",
+      "userImage": "/assets/users/user5.jpg"
+    },
+    {
+      "id": 7,
+      "productId": 3,
+      "userName": "Pedro Sánchez",
+      "rating": 5,
+      "date": "2024-02-18",
+      "userImage": "/assets/users/user6.jpg"
+    },
+    {
+      "id": 8,
+      "productId": 3,
+      "userName": "Elena Ruiz",
+      "rating": 5,
+      "date": "2024-02-20",
+      "userImage": "/assets/users/user7.jpg"
+    },
+    {
+      "id": 9,
+      "productId": 3,
+      "userName": "Mario Castro",
+      "rating": 4,
+      "date": "2024-02-22",
+      "userImage": "/assets/users/user8.jpg"
+    },
+    {
+      "id": 10,
+      "productId": 3,
+      "userName": "Sofía Morales",
+      "rating": 5,
+      "date": "2024-02-25",
+      "userImage": "/assets/users/user9.jpg"
+    },
+    {
+      "id": 11,
+      "productId": 4,
+      "userName": "Ricardo Vargas",
+      "rating": 3,
+      "date": "2024-03-01",
+      "userImage": "/assets/users/user10.jpg"
+    },
+    {
+      "id": 12,
+      "productId": 4,
+      "userName": "Clara Ortega",
+      "rating": 2,
+      "date": "2024-03-03",
+      "userImage": "/assets/users/user11.jpg"
+    },
+    {
+      "id": 13,
+      "productId": 4,
+      "userName": "Fernando Reyes",
+      "rating": 3,
+      "date": "2024-03-05",
+      "userImage": "/assets/users/user12.jpg"
+    },
+    {
+      "id": 14,
+      "productId": 5,
+      "userName": "Patricia Silva",
+      "rating": 4,
+      "date": "2024-03-08",
+      "userImage": "/assets/users/user13.jpg"
+    },
+    {
+      "id": 15,
+      "productId": 5,
+      "userName": "Roberto Méndez",
+      "rating": 3,
+      "date": "2024-03-10",
+      "userImage": "/assets/users/user14.jpg"
+    },
+    {
+      "id": 16,
+      "productId": 5,
+      "userName": "Carmen Núñez",
+      "rating": 4,
+      "date": "2024-03-12",
+      "userImage": "/assets/users/user15.jpg"
+    },
+    {
+      "id": 17,
+      "productId": 5,
+      "userName": "Ángel Jiménez",
+      "rating": 3,
+      "date": "2024-03-15",
+      "userImage": "/assets/users/user16.jpg"
+    },
+    {
+      "id": 18,
+      "productId": 6,
+      "userName": "Isabel Torres",
+      "rating": 5,
+      "date": "2024-03-18",
+      "userImage": "/assets/users/user17.jpg"
+    },
+    {
+      "id": 19,
+      "productId": 6,
+      "userName": "Javier Ramírez",
+      "rating": 5,
+      "date": "2024-03-20",
+      "userImage": "/assets/users/user18.jpg"
+    },
+    {
+      "id": 20,
+      "productId": 6,
+      "userName": "Lucía Herrera",
+      "rating": 4,
+      "date": "2024-03-22",
+      "userImage": "/assets/users/user19.jpg"
+    },
+    {
+      "id": 21,
+      "productId": 6,
+      "userName": "Diego Castro",
+      "rating": 4,
+      "date": "2024-03-25",
+      "userImage": "/assets/users/user20.jpg"
+    },
+    {
+      "id": 22,
+      "productId": 6,
+      "userName": "Eva Mendoza",
+      "rating": 4,
+      "date": "2024-03-28",
+      "userImage": "/assets/users/user21.jpg"
+    },
+    {
+      "id": 23,
+      "productId": 31,
+      "userName": "Raúl Ortiz",
+      "rating": 5,
+      "date": "2024-01-10",
+      "userImage": "/assets/users/user22.jpg"
+    },
+    {
+      "id": 24,
+      "productId": 31,
+      "userName": "Teresa Medina",
+      "rating": 4,
+      "date": "2024-01-15",
+      "userImage": "/assets/users/user23.jpg"
+    },
+    {
+      "id": 25,
+      "productId": 31,
+      "userName": "Sergio Rojas",
+      "rating": 5,
+      "date": "2024-01-20",
+      "userImage": "/assets/users/user24.jpg"
+    },
+    {
+      "id": 26,
+      "productId": 31,
+      "userName": "Natalia Paredes",
+      "rating": 4,
+      "date": "2024-01-25",
+      "userImage": "/assets/users/user25.jpg"
+    },
+    {
+      "id": 27,
+      "productId": 32,
+      "userName": "Óscar Vega",
+      "rating": 2,
+      "date": "2024-02-01",
+      "userImage": "/assets/users/user26.jpg"
+    },
+    {
+      "id": 28,
+      "productId": 32,
+      "userName": "Marta León",
+      "rating": 3,
+      "date": "2024-02-05",
+      "userImage": "/assets/users/user27.jpg"
+    },
+    {
+      "id": 29,
+      "productId": 33,
+      "userName": "Sergio Rojas",
+      "rating": 5,
+      "date": "2024-02-08",
+      "userImage": "/assets/users/user24.jpg"
+    },
+    {
+      "id": 30,
+      "productId": 33,
+      "userName": "Teresa Medina",
+      "rating": 3,
+      "date": "2024-02-10",
+      "userImage": "/assets/users/user23.jpg"
+    },
+    {
+      "id": 31,
+      "productId": 33,
+      "userName": "Carlos Rodríguez",
+      "rating": 4,
+      "date": "2024-02-12",
+      "userImage": "/assets/users/user1.jpg"
+    },
+    {
+      "id": 32,
+      "productId": 34,
+      "userName": "Isabel Torres",
+      "rating": 5,
+      "date": "2024-02-15",
+      "userImage": "/assets/users/user17.jpg"
+    },
+    {
+      "id": 33,
+      "productId": 34,
+      "userName": "Javier Ramírez",
+      "rating": 4,
+      "date": "2024-02-18",
+      "userImage": "/assets/users/user18.jpg"
+    },
+    {
+      "id": 34,
+      "productId": 34,
+      "userName": "Lucía Herrera",
+      "rating": 5,
+      "date": "2024-02-20",
+      "userImage": "/assets/users/user19.jpg"
+    },
+    {
+      "id": 35,
+      "productId": 34,
+      "userName": "Diego Castro",
+      "rating": 4,
+      "date": "2024-02-22",
+      "userImage": "/assets/users/user20.jpg"
+    },
+    {
+      "id": 36,
+      "productId": 34,
+      "userName": "Eva Mendoza",
+      "rating": 4,
+      "date": "2024-02-25",
+      "userImage": "/assets/users/user21.jpg"
+    },
+    {
+      "id": 37,
+      "productId": 35,
+      "userName": "Ana Martínez",
+      "rating": 3,
+      "date": "2024-03-01",
+      "userImage": "/assets/users/user2.jpg"
+    },
+    {
+      "id": 38,
+      "productId": 35,
+      "userName": "José García",
+      "rating": 2,
+      "date": "2024-03-03",
+      "userImage": "/assets/users/user4.jpg"
+    },
+    {
+      "id": 39,
+      "productId": 35,
+      "userName": "Laura Díaz",
+      "rating": 4,
+      "date": "2024-03-05",
+      "userImage": "/assets/users/user5.jpg"
+    },
+    {
+      "id": 40,
+      "productId": 36,
+      "userName": "Pedro Sánchez",
+      "rating": 4,
+      "date": "2024-03-08",
+      "userImage": "/assets/users/user6.jpg"
+    },
+    {
+      "id": 41,
+      "productId": 36,
+      "userName": "Elena Ruiz",
+      "rating": 3,
+      "date": "2024-03-10",
+      "userImage": "/assets/users/user7.jpg"
+    },
+    {
+      "id": 42,
+      "productId": 36,
+      "userName": "Mario Castro",
+      "rating": 3,
+      "date": "2024-03-12",
+      "userImage": "/assets/users/user8.jpg"
+    },
+    {
+      "id": 43,
+      "productId": 36,
+      "userName": "Sofía Morales",
+      "rating": 4,
+      "date": "2024-03-15",
+      "userImage": "/assets/users/user9.jpg"
+    }
+  ],
+  "classifications": [
+  {
+    "id": 1,
+    "storeName": "galia",
+    "name": "Helados",
+    "description": "Deliciosos helados artesanales en diversas presentaciones",
+    "image": "/assets/clasifications/icereams.png"
+  },
+  {
+    "id": 2,
+    "storeName": "galia",
+    "name": "Bebidas",
+    "description": "Refrescos, batidos y bebidas frías para refrescarte",
+    "image": "/assets/clasifications/softdrinks.png"
+  },
+  {
+    "id": 3,
+    "storeName": "galia",
+    "name": "Dulces",
+    "description": "Postres y dulces caseros recién horneados",
+    "image": "/assets/clasifications/candy.png"
+  },
+  {
+    "id": 4,
+    "storeName": "galia",
+    "name": "Entrepanes",
+    "description": "Sándwiches y bocadillos con ingredientes frescos",
+    "image": "/assets/clasifications/breads.png"
+  },
+  {
+    "id": 5,
+    "storeName": "galia",
+    "name": "Cafés",
+    "description": "Café cubano de alta calidad en todas sus variedades",
+    "image": "/assets/clasifications/coffes.png"
+  },
+  {
+    "id": 6,
+    "storeName": "rosto",
+    "name": "Pollos",
+    "description": "Pollo frito crujiente y sabroso en diversas presentaciones",
+    "image": "/assets/images/no_img.jpg"
+  },
+  {
+    "id": 7,
+    "storeName": "rosto",
+    "name": "Bebidas",
+    "description": "Refrescos y bebidas para acompañar tu comida",
+    "image": "/assets/clasifications/softdrinks.png"
+  },
+  {
+    "id": 8,
+    "storeName": "rosto",
+    "name": "Entrepanes",
+    "description": "Sándwiches especiales con pollo y más",
+    "image": "/assets/clasifications/breads.png"
+  },
+  {
+    "id": 9,
+    "storeName": "rosto",
+    "name": "Cafés",
+    "description": "Café de calidad para disfrutar en cualquier momento",
+    "image": "/assets/clasifications/coffes.png"
+  }
+]
+}
